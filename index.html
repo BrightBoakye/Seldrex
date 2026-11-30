@@ -3,7 +3,8 @@
 <head>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta charset="utf-8">
-<title>Seldrex — AI Compliance Review for African PSPs</title>
+<title>Seldrex — AI &amp; Cybersecurity Technologies | Seldrex Compliance</title>
+<meta name="description" content="Seldrex is an AI and cybersecurity technology company building intelligent cybersecurity technologies and resilience solutions for Africa's digital economy. Seldrex Compliance is our first product.">
 <style>
   @font-face {
     font-family: 'Orbitron';
@@ -547,6 +548,53 @@
   .signup-form input, .signup-form textarea { border-radius: 0; border-color: rgba(0,240,200,0.3); background: rgba(0,240,200,0.04); }
   .signup-form input:focus, .signup-form textarea:focus { border-color: var(--magenta); box-shadow: 0 0 0 1px var(--magenta), 0 0 18px rgba(255,43,214,0.3); }
 
+  /* ===== brand architecture: master brand + product/division system ===== */
+  .wordmark .wm-text { display: flex; flex-direction: column; line-height: 1.1; }
+  .wordmark .descriptor {
+    font-family: 'Orbitron', sans-serif; font-size: 0.5rem; letter-spacing: 0.2em; text-transform: uppercase;
+    color: var(--muted); margin-top: 4px; white-space: nowrap;
+  }
+  footer .tagline { color: var(--teal); font-family: 'Orbitron', sans-serif; font-size: 0.7rem; letter-spacing: 0.1em; margin: 14px 0 6px; }
+
+  .spotlight {
+    position: relative; display: grid; gap: 6px; margin-top: clamp(36px, 6vw, 56px); max-width: 640px;
+    padding: 20px 22px; text-decoration: none; color: var(--ink);
+    border: 1px solid rgba(0,240,200,0.5);
+    background: linear-gradient(90deg, rgba(0,240,200,0.09), rgba(255,43,214,0.05));
+    box-shadow: 7px 7px 0 rgba(255,43,214,0.2);
+    transition: border-color 0.15s ease, transform 0.15s ease;
+  }
+  .spotlight:hover { border-color: var(--magenta); transform: translate(-1px, -1px); }
+  .spot-tag { font-family: 'Orbitron', sans-serif; font-size: 0.58rem; letter-spacing: 0.2em; color: var(--acid); }
+  .spot-name { font-family: 'Orbitron', sans-serif; font-weight: 700; font-size: 1.15rem; letter-spacing: 0.08em; text-shadow: 0 0 14px rgba(0,240,200,0.5); }
+  .spot-desc { color: var(--muted); font-size: 0.92rem; }
+  .spot-go { margin-top: 4px; font-family: 'Orbitron', sans-serif; font-size: 0.62rem; letter-spacing: 0.16em; color: var(--teal); text-transform: uppercase; }
+
+  .arch { margin-top: clamp(28px, 5vw, 44px); }
+  .arch-root { position: relative; width: fit-content; margin: 0 auto; text-align: center; padding: 14px 28px; border: 1px solid rgba(0,240,200,0.5); background: rgba(0,240,200,0.06); }
+  .arch-root-name { display: block; font-family: 'Orbitron', sans-serif; font-weight: 800; letter-spacing: 0.22em; font-size: 1.1rem; text-shadow: 0 0 14px rgba(0,240,200,0.6); }
+  .arch-root-sub { display: block; margin-top: 4px; font-family: 'Orbitron', sans-serif; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--muted); }
+  .arch-root::after { content: ""; position: absolute; left: 50%; top: 100%; width: 1px; height: 22px; background: rgba(0,240,200,0.45); }
+  .arch-row { position: relative; margin-top: 22px; padding-top: 22px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; }
+  .arch-row::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px; background: rgba(0,240,200,0.45); }
+  .arch-node { position: relative; padding: 16px 14px; border: 1px dashed rgba(142,147,181,0.5); background: rgba(255,255,255,0.02); }
+  .arch-node::before { content: ""; position: absolute; left: 50%; bottom: 100%; width: 1px; height: 22px; background: rgba(0,240,200,0.3); }
+  .arch-node.live { border: 1px solid var(--teal); background: linear-gradient(180deg, rgba(0,240,200,0.09), rgba(255,43,214,0.04)); box-shadow: 0 0 26px -6px rgba(0,240,200,0.45), 5px 5px 0 rgba(255,43,214,0.2); }
+  .arch-node.live::before { background: var(--teal); }
+  .arch-node h3 { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; margin-top: 0.8em; }
+  .arch-node p { margin: 0.55em 0 0; font-size: 0.82rem; line-height: 1.45; color: var(--muted); }
+  .arch-status { display: inline-block; font-family: 'Orbitron', sans-serif; font-size: 0.52rem; letter-spacing: 0.14em; padding: 0.3em 0.55em; border: 1px dashed rgba(142,147,181,0.6); color: var(--muted); }
+  .arch-status.live { background: var(--acid); color: #14120a; border: 0; }
+  .arch-note { margin: 22px 0 0; max-width: 62ch; font-size: 0.86rem; color: var(--muted); }
+  @media (max-width: 980px) {
+    .arch-row { grid-template-columns: repeat(2, minmax(0, 1fr)); padding-top: 0; }
+    .arch-row::before, .arch-node::before, .arch-root::after { display: none; }
+    .arch-root { margin: 0 0 16px; }
+  }
+  @media (max-width: 560px) { .arch-row { grid-template-columns: 1fr; } }
+  @media (max-width: 900px) { .wordmark .descriptor { display: none; } }
+  @media (prefers-reduced-motion: reduce) { .spotlight { transition: none; } .spotlight:hover { transform: none; } }
+
   nav.site-nav a, .btn { white-space: nowrap; }
   @media (max-width: 860px) { nav.site-nav a.navlink { display: none; } }
   @media (max-width: 640px) {
@@ -569,13 +617,16 @@
   <div class="wrap">
     <a class="wordmark" href="#top">
       <span class="shield">🛡️</span>
-      <span class="name">SELDREX</span>
+      <span class="wm-text">
+        <span class="name">SELDREX</span>
+        <span class="descriptor">AI &amp; Cybersecurity Technologies</span>
+      </span>
       <span class="sys" aria-hidden="true">SYS//ONLINE</span>
     </a>
     <nav class="site-nav">
-      <a class="navlink" href="#demo">Try it</a>
+      <a class="navlink" href="#compliance">Compliance</a>
       <a class="navlink" href="#how">How it works</a>
-      <a class="navlink" href="#scope">Scope</a>
+      <a class="navlink" href="#vision">Vision</a>
       <a class="btn" href="#signup">Request Access</a>
     </nav>
   </div>
@@ -583,20 +634,37 @@
 
 <div class="ticker" aria-hidden="true">
   <div class="ticker-track">
-    <div class="ticker-group"><span>BOG CISD 2026</span><i>//</i><span>LICENCE-AWARE REVIEW</span><i>//</i><span>TIER 5 PSP — LIVE</span><i>//</i><span>EVERY FINDING CITED</span><i>//</i><span>UPLOAD → SCAN → FIX</span><i>//</i></div>
-    <div class="ticker-group"><span>BOG CISD 2026</span><i>//</i><span>LICENCE-AWARE REVIEW</span><i>//</i><span>TIER 5 PSP — LIVE</span><i>//</i><span>EVERY FINDING CITED</span><i>//</i><span>UPLOAD → SCAN → FIX</span><i>//</i></div>
+    <div class="ticker-group"><span>SELDREX</span><i>//</i><span>AI &amp; CYBERSECURITY TECHNOLOGIES</span><i>//</i><span>SECURING AFRICA'S DIGITAL FUTURE &amp; BEYOND</span><i>//</i><span>SELDREX COMPLIANCE — LIVE</span><i>//</i><span>BOG CISD 2026</span><i>//</i></div>
+    <div class="ticker-group"><span>SELDREX</span><i>//</i><span>AI &amp; CYBERSECURITY TECHNOLOGIES</span><i>//</i><span>SECURING AFRICA'S DIGITAL FUTURE &amp; BEYOND</span><i>//</i><span>SELDREX COMPLIANCE — LIVE</span><i>//</i><span>BOG CISD 2026</span><i>//</i></div>
   </div>
 </div>
 
 <main id="top">
   <section class="hero">
     <div class="wrap">
-      <div class="eyebrow">AI COMPLIANCE REVIEW · BOG CISD 2026 · TIER 5 PSP</div>
-      <h1 data-text="Your policy, reviewed like an examiner would — not scored like a quiz.">Your policy, reviewed like an examiner would — not scored like a quiz.</h1>
-      <p class="lede">Seldrex reads your actual cybersecurity policy and checks it against the exact BoG CISD 2026 controls that apply to your licence. Not a generic score — a section-by-section verdict, with the citation and the fix.</p>
+      <div class="eyebrow">SELDREX · AI &amp; CYBERSECURITY TECHNOLOGIES</div>
+      <h1 data-text="Securing Africa's Digital Future &amp; Beyond.">Securing Africa's Digital Future &amp; Beyond.</h1>
+      <p class="lede">Seldrex is an AI and cybersecurity technology company focused on developing intelligent cybersecurity technologies and resilience solutions for Africa's digital economy.</p>
       <div class="hero-cta">
-        <a class="btn" href="#demo">▶ Run the sample scan</a>
+        <a class="btn" href="#compliance">Explore Seldrex Compliance →</a>
         <a class="btn btn-ghost" href="#signup">Request early access</a>
+      </div>
+
+      <a class="spotlight" href="#compliance">
+        <span class="spot-tag">INITIAL PRODUCT · LIVE NOW</span>
+        <span class="spot-name">SELDREX COMPLIANCE</span>
+        <span class="spot-desc">AI-powered regulatory compliance and cybersecurity document intelligence for African financial institutions.</span>
+        <span class="spot-go">View the product →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="block" id="compliance">
+    <div class="wrap">
+      <div class="block-head" data-reveal>
+        <div class="eyebrow">SELDREX COMPLIANCE · INITIAL PRODUCT</div>
+        <h2>Your policy, reviewed like an examiner would — not scored like a quiz.</h2>
+        <p class="sub">Seldrex Compliance reads your actual cybersecurity policy and checks it against the exact BoG CISD 2026 controls that apply to your licence. Not a generic score — a section-by-section verdict, with the citation and the fix.</p>
       </div>
 
       <div class="demo-shell" id="demo">
@@ -642,7 +710,7 @@
   <section class="block" id="why">
     <div class="wrap">
       <div class="block-head" data-reveal>
-        <div class="eyebrow">WHY WE BUILT THIS</div>
+        <div class="eyebrow">WHY SELDREX COMPLIANCE</div>
         <h2>A national directive isn't a one-size checklist.</h2>
         <p class="sub">This came back, unprompted, in every conversation we had with payment companies and fintechs.</p>
       </div>
@@ -669,7 +737,7 @@
   <section class="block" id="how">
     <div class="wrap">
       <div class="block-head" data-reveal>
-        <div class="eyebrow">HOW IT WORKS</div>
+        <div class="eyebrow">HOW SELDREX COMPLIANCE WORKS</div>
         <h2>Three steps. No consultant call.</h2>
       </div>
       <div class="steps">
@@ -699,7 +767,7 @@
       <div class="scope-card" data-reveal>
         <span class="tag live">LIVE NOW</span>
         <h3>Tier 5 — PSP Medium, PSP Standard, PFTSP</h3>
-        <p>Full BoG CISD 2026 document review, Ghana.</p>
+        <p>Seldrex Compliance: full BoG CISD 2026 document review, Ghana.</p>
         <div class="scope-future">
           <span class="tag soon">Tier 1–4 — coming next</span>
           <span class="tag soon">CBN Nigeria — coming next</span>
@@ -708,11 +776,56 @@
     </div>
   </section>
 
+  <section class="block" id="vision">
+    <div class="wrap">
+      <div class="block-head" data-reveal>
+        <div class="eyebrow">THE LONGER VISION</div>
+        <h2>One company. One product today. Room to grow.</h2>
+        <p class="sub">Our immediate focus is developing, validating and commercialising Seldrex Compliance. The divisions below are where we intend to build over time: direction, not launched products.</p>
+      </div>
+
+      <div class="arch" data-reveal>
+        <div class="arch-root">
+          <span class="arch-root-name">SELDREX</span>
+          <span class="arch-root-sub">AI &amp; Cybersecurity Technologies</span>
+        </div>
+        <div class="arch-row">
+          <div class="arch-node live">
+            <span class="arch-status live">LIVE NOW</span>
+            <h3>Seldrex Compliance</h3>
+            <p>AI-powered regulatory compliance and cybersecurity document intelligence for African financial institutions.</p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-status">FUTURE DIVISION</span>
+            <h3>Seldrex Intelligence</h3>
+            <p>Cybersecurity intelligence and risk.</p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-status">FUTURE DIVISION</span>
+            <h3>Seldrex Defense</h3>
+            <p>Defensive security technologies.</p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-status">FUTURE DIVISION</span>
+            <h3>Seldrex AI</h3>
+            <p>AI security, governance and assurance.</p>
+          </div>
+          <div class="arch-node">
+            <span class="arch-status">FUTURE DIVISION</span>
+            <h3>Seldrex Research</h3>
+            <p>Applied AI and cybersecurity research.</p>
+          </div>
+        </div>
+      </div>
+      <p class="arch-note" data-reveal>Seldrex Compliance is the only product available today. The future divisions are long-term vision and have not been launched.</p>
+    </div>
+  </section>
+
   <section class="block cta-block" id="signup">
     <div class="wrap">
       <div class="eyebrow">GET IN</div>
       <h2 data-reveal>Ready to see what's actually in your policy?</h2>
-      <p class="sub" data-reveal>We're onboarding a small number of PSPs directly right now. Tell us who you are and we'll reach out.</p>
+      <p class="sub" data-reveal>We're onboarding a small number of PSPs onto Seldrex Compliance directly right now. Tell us who you are and we'll reach out.</p>
 
       <!-- Netlify auto-detects this at deploy time because of data-netlify + the
            hidden form-name field. Submissions show up under Site -> Forms in your
@@ -721,6 +834,7 @@
       <form class="signup-form" id="signupForm" data-reveal novalidate
             name="signup" method="POST" data-netlify="true" netlify-honeypot="bot-field">
         <input type="hidden" name="form-name" value="signup">
+        <input type="hidden" name="product" value="seldrex-compliance">
         <p style="display:none"><label>Don't fill this out: <input name="bot-field"></label></p>
         <div>
           <label for="su-name">Name</label>
@@ -750,10 +864,11 @@
   <footer>
     <div class="wrap">
       <div>
-        <a class="wordmark" href="#top"><span class="shield">🛡️</span><span class="name">SELDREX</span></a>
-        <p class="fine">Seldrex is a compliance readiness tool supporting document review against BoG CISD 2026. It does not constitute legal advice and is not a substitute for a qualified compliance or legal professional.</p>
+        <a class="wordmark" href="#top"><span class="shield">🛡️</span><span class="wm-text"><span class="name">SELDREX</span><span class="descriptor">AI &amp; Cybersecurity Technologies</span></span></a>
+        <p class="fine tagline">Securing Africa's Digital Future &amp; Beyond.</p>
+        <p class="fine">Seldrex Compliance is a compliance readiness tool supporting document review against BoG CISD 2026. It does not constitute legal advice and is not a substitute for a qualified compliance or legal professional.</p>
       </div>
-      <div class="fmono">hello@seldrex.com</div>
+      <div class="fmono"><a href="mailto:contact@seldrex.com" style="color:inherit;text-decoration:none">contact@seldrex.com</a></div>
     </div>
   </footer>
 </main>
@@ -969,7 +1084,7 @@
   function mailtoFallback(data) {
     var body = 'Name: ' + data.name + '\nCompany: ' + data.company + '\nEmail: ' + data.email +
       (data.message ? '\nMessage: ' + data.message : '');
-    return 'mailto:hello@seldrex.com?subject=Early%20access&body=' + encodeURIComponent(body);
+    return 'mailto:contact@seldrex.com?subject=Early%20access&body=' + encodeURIComponent(body);
   }
 
   function encodeForm(data) {
@@ -988,7 +1103,8 @@
       email: document.getElementById('su-email').value.trim(),
       company: document.getElementById('su-company').value.trim(),
       message: document.getElementById('su-message').value.trim(),
-      licence_tier: activeTier()
+      licence_tier: activeTier(),
+      product: 'seldrex-compliance'
     };
     if (!data.name || !data.email || !data.company) {
       statusEl.textContent = 'Name, email, and company are required.';
