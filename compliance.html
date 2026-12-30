@@ -619,6 +619,46 @@
     .ticker-track, .hero::before, .sys::before { animation: none; }
     .hero h1::before, .hero h1::after { display: none; }
   }
+
+  :root {
+    --bg: #07090B; --bg-raise: #0C1013; --card: #0E1317; --ink: #F1F5F6; --muted: #A2AEB6;
+    --teal: #4FD8CB; --teal-ink: #04201D; --magenta: #4FD8CB; --acid: #4FD8CB; --cyan-hot: #4FD8CB; --electric: #4FD8CB;
+    --line: rgba(255,255,255,0.1); --glass: rgba(255,255,255,0.025);
+    --ok: #4FD8CB; --ok-soft: rgba(79,216,203,0.13); --warn: #E7B45A; --warn-soft: rgba(231,180,90,0.13);
+    --bad: #F0808A; --bad-soft: rgba(240,128,138,0.12);
+    color-scheme: dark;
+  }
+  /* ================= PREMIUM LAYER: calm version of the page ================= */
+  body { background: var(--bg); font-size: 1.05rem; }
+  body::before, body::after, .hero::before, .hero h1::before, .hero h1::after, .ticker, .sys, #bgfx, section.block::before, .block-head h2::after, .feature-card::before, .feature-card::after, .scope-card::before, .scope-card::after, .score-panel::before, .score-panel::after, .eyebrow::before, .console::before, .feature-card .icon { display: none !important; }
+  .hero h1, .block-head h2, .cta-block h2, h3, .feature-card h3, .arch-node h3, .scope-card h3 { font-family: 'Exo 2', sans-serif !important; font-weight: 600; text-transform: none; letter-spacing: -0.015em; text-shadow: none; }
+  .hero h1 { background: none; color: var(--ink); filter: none; font-size: clamp(2.35rem, 5.3vw, 4rem); line-height: 1.05; }
+  .block-head h2, .cta-block h2 { font-size: clamp(1.8rem, 3.6vw, 2.6rem); line-height: 1.15; } .feature-card h3, .arch-node h3, .scope-card h3 { font-size: 1.15rem; }
+  .eyebrow, .tag, .chip, .status-chip, .arch-status, .spot-tag, .spot-go, .demo-titlebar .label, .signup-form label, .score-band, .arch-root-sub, nav.site-nav a.navlink, footer .tagline, .wordmark .descriptor { font-family: 'Exo 2', sans-serif !important; letter-spacing: 0.01em; text-shadow: none; font-size: 0.9rem; text-transform: none; }
+  .wordmark .descriptor { display: none; } .eyebrow { color: var(--teal); } .chip, .chip.active { font-size: 0.92rem; border-radius: 8px; box-shadow: none; }
+  .site-header { background: rgba(7,9,11,0.86); border-bottom: 1px solid var(--line); box-shadow: none; } .wordmark span.name { text-shadow: none; letter-spacing: 0.12em; } .logo-mark { filter: none; }
+  .btn, .btn:hover { clip-path: none; border-radius: 10px; font: 600 1rem 'Exo 2', sans-serif; letter-spacing: 0; text-transform: none; background: var(--teal); color: var(--teal-ink); border: 1px solid var(--teal); box-shadow: none; transform: none; padding: 0.8em 1.4em; }
+  .btn:hover { background: #7BE7DC; } .btn-ghost, .btn-ghost:hover { background: transparent; color: var(--ink); border-color: rgba(255,255,255,0.22); box-shadow: none; }
+  .demo-shell, .spotlight, .feature-card, .scope-card, .score-panel, .finding-card, .arch-node, .arch-root, .arch-node.live { border-radius: 14px; border: 1px solid var(--line); background: var(--card); box-shadow: none; }
+  .feature-card:hover, .spotlight:hover, .finding-card:hover { transform: none; box-shadow: none; border-color: rgba(255,255,255,0.22); }
+  .demo-titlebar { background: transparent; border-bottom: 1px solid var(--line); } .demo-titlebar .dots { display: none; } .console, .score-num, .arch-root-name, .spot-name, .step .step-num { text-shadow: none; } .score-ring .fill { filter: none; }
+  .spot-name, .score-num, .step .step-num { font-family: 'Exo 2', sans-serif; letter-spacing: 0; } section.block, .step { border-top: 1px solid var(--line); } .step:last-child { border-bottom: 1px solid var(--line); }
+  .tag.live, .arch-status.live { background: var(--ok-soft); color: var(--teal); box-shadow: none; border-radius: 6px; } .tag, .status-chip, .arch-status { border-radius: 6px; }
+  .signup-form input, .signup-form textarea { border-radius: 10px; border-color: rgba(255,255,255,0.18); background: #080B0D; font-size: 1rem; } .signup-form input:focus, .signup-form textarea:focus { border-color: var(--teal); box-shadow: 0 0 0 1px var(--teal); }
+  #sky { position: fixed; left: 0; top: 0; z-index: 0; pointer-events: none; }
+  main, footer { position: relative; z-index: 1; }
+
+  /* pointer that matches the brand: mouse users only */
+  @media (hover: hover) and (pointer: fine) {
+    html, body { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M3 3 L23 11.5 L14 14.5 L10.5 23.5 Z%22 fill=%22%2307090B%22 stroke=%22%234FD8CB%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") 3 3, auto; }
+    a, button, .btn, .chip, .opt, select, label[for] { cursor: url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%2232%22 height=%2232%22 viewBox=%220 0 32 32%22%3E%3Cpath d=%22M3 3 L23 11.5 L14 14.5 L10.5 23.5 Z%22 fill=%22%234FD8CB%22 stroke=%22%234FD8CB%22 stroke-width=%221.8%22 stroke-linejoin=%22round%22/%3E%3C/svg%3E") 3 3, pointer; }
+    input, textarea { cursor: text; }
+    button:disabled, .chip[data-live="false"] { cursor: not-allowed; }
+  }
+  #cur { position: fixed; left: 0; top: 0; width: 34px; height: 34px; margin: -17px 0 0 -17px; z-index: 70; pointer-events: none; opacity: 0; transition: opacity 0.2s; }
+  #cur i { position: absolute; inset: 0; border: 1px solid var(--teal); border-radius: 50%; opacity: 0.4; transition: transform 0.18s, opacity 0.18s; }
+  #cur.on { opacity: 1; }
+  #cur.hot i { transform: scale(1.3); opacity: 0.8; }
 </style>
 
 <canvas id="bgfx" aria-hidden="true"></canvas>
@@ -951,27 +991,6 @@
   window.addEventListener('resize', function () { resize(); initParticles(); });
   draw();
 
-  // hero headline "decode" effect on load (skipped for reduced motion)
-  var h1 = document.querySelector('.hero h1');
-  if (h1 && !reduced) {
-    var finalText = h1.textContent;
-    h1.setAttribute('aria-label', finalText);
-    h1.style.minHeight = h1.offsetHeight + 'px';
-    var glyphs = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789#';
-    var frame = 0, total = 34;
-    var decode = setInterval(function () {
-      frame++;
-      var reveal = Math.floor(finalText.length * (frame / total));
-      var out = '';
-      for (var i = 0; i < finalText.length; i++) {
-        var ch = finalText[i];
-        out += (i < reveal || !/[A-Za-z]/.test(ch)) ? ch : glyphs[Math.floor(Math.random() * glyphs.length)];
-      }
-      h1.textContent = out;
-      if (frame >= total) { clearInterval(decode); h1.textContent = finalText; h1.style.minHeight = ''; }
-    }, 32);
-  }
-
   // interactive demo
   var SAMPLE_FINDINGS = [
     { cite: 'PART III · SEC. 10', status: 'bad', label: 'MISSING', title: 'Appointment', text: 'No Board resolution confirming CISO appointment or prior BoG approval.' },
@@ -1146,5 +1165,81 @@
     }
     submitBtn.disabled = false;
   });
+})();
+</script>
+
+<script>
+(function () {
+  // soft ring that trails the neon pointer; off for touch and reduced motion
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var c = document.createElement('div'); c.id = 'cur'; c.setAttribute('aria-hidden', 'true'); c.appendChild(document.createElement('i')); document.body.appendChild(c);
+  var x = 0, y = 0, tx = 0, ty = 0, run = false, shown = false;
+  function step() {
+    x += (tx - x) * 0.22; y += (ty - y) * 0.22;
+    c.style.transform = 'translate(' + x + 'px,' + y + 'px)';
+    if (Math.abs(tx - x) + Math.abs(ty - y) > 0.3) requestAnimationFrame(step); else run = false;
+  }
+  addEventListener('pointermove', function (e) {
+    if (e.pointerType !== 'mouse') return;
+    tx = e.clientX; ty = e.clientY; if (!shown) { x = tx; y = ty; shown = true; }
+    var t = e.target.closest ? e.target : document.body;
+    c.classList.toggle('on', !t.closest('input,textarea,select,video'));
+    c.classList.toggle('hot', !!t.closest('a,button:not(:disabled)'));
+    if (!run) { run = true; requestAnimationFrame(step); }
+  }, { passive: true });
+  document.documentElement.addEventListener('mouseleave', function () { c.classList.remove('on'); shown = false; });
+})();
+</script>
+
+<script>
+(function () {
+  // Background: drifting stars and a few small network clusters, kept to the page edges
+  var cv = document.createElement('canvas'); cv.id = 'sky'; cv.setAttribute('aria-hidden', 'true'); document.body.prepend(cv);
+  var c = cv.getContext('2d'), still = matchMedia('(prefers-reduced-motion: reduce)').matches, W, H, R, stars, groups, last = 0, mx = 0, sx = 0;
+  function rnd(a, b) { return a + Math.random() * (b - a); }
+  function wrap(v, n) { return ((v % n) + n) % n; }
+  function build() {
+    var small = W < 860, n = Math.min(190, Math.round(W * H / 7000)); stars = []; groups = [];
+    for (var i = 0; i < n; i++) { var z = Math.random(); stars.push({ x: rnd(0, W), y: rnd(0, H), z: z, r: 0.7 + z * 1.1, p: rnd(0, 6.28), teal: Math.random() < 0.35 }); }
+    var count = small ? 3 : 6, span = H * 1.5;
+    for (var g = 0; g < count; g++) {
+      var size = small ? rnd(46, 70) : rnd(80, 140), nodes = [], links = [], m = small ? 8 : 13;
+      for (var k = 0; k < m; k++) { var a = rnd(0, 6.28), d = Math.sqrt(Math.random()) * size; nodes.push({ x: Math.cos(a) * d, y: Math.sin(a) * d, p: rnd(0, 6.28), r: rnd(1, 2.1) }); }
+      for (var a1 = 0; a1 < m; a1++) for (var b = a1 + 1; b < m; b++) if (Math.hypot(nodes[a1].x - nodes[b].x, nodes[a1].y - nodes[b].y) < size * 0.72) links.push([a1, b]);
+      groups.push({ x: g % 2 ? W * rnd(0.93, 1) : W * rnd(0, 0.07), y: span * (g + rnd(0.2, 0.8)) / count, nodes: nodes, links: links, size: size, spin: rnd(0.02, 0.045) * (g % 2 ? 1 : -1), p: rnd(0, 9) });
+    }
+  }
+  function draw(ms) {
+    var t = still ? 0 : ms / 1000, s = scrollY, dim = W < 860 ? 0.6 : 1, span = H * 1.5; sx += (mx - sx) * 0.06;
+    c.setTransform(R, 0, 0, R, 0, 0); c.clearRect(0, 0, W, H);
+    for (var i = 0; i < stars.length; i++) {
+      var q = stars[i], x = wrap(q.x + t * (1.5 + q.z * 5) - sx * q.z * 14, W), y = wrap(q.y - t * (0.6 + q.z * 2) - s * (0.04 + q.z * 0.12), H);
+      c.globalAlpha = (0.14 + q.z * 0.42) * (0.72 + 0.28 * Math.sin(t * 0.9 + q.p)) * dim; c.fillStyle = q.teal ? '#4FD8CB' : '#DDE8EA';
+      c.beginPath(); c.arc(x, y, q.r, 0, 6.29); c.fill();
+    }
+    for (var g = 0; g < groups.length; g++) {
+      var G = groups[g], cy = wrap(G.y - s * 0.22 - t * 2 + G.size, span) - G.size, cx = G.x + Math.sin(t * 0.08 + G.p) * 16 - sx * 20;
+      if (cy > H + G.size) continue;
+      var a = t * G.spin, ca = Math.cos(a), sa = Math.sin(a), P = G.nodes.map(function (n) { var nx = n.x + Math.sin(t * 0.4 + n.p) * 5, ny = n.y + Math.cos(t * 0.35 + n.p) * 5; return [cx + nx * ca - ny * sa, cy + nx * sa + ny * ca]; });
+      c.strokeStyle = '#4FD8CB'; c.lineWidth = 0.8; c.globalAlpha = 0.17 * dim; c.beginPath();
+      G.links.forEach(function (l) { c.moveTo(P[l[0]][0], P[l[0]][1]); c.lineTo(P[l[1]][0], P[l[1]][1]); }); c.stroke();
+      c.fillStyle = '#4FD8CB'; c.globalAlpha = 0.55 * dim;
+      P.forEach(function (p, i) { c.beginPath(); c.arc(p[0], p[1], G.nodes[i].r, 0, 6.29); c.fill(); });
+      if (!still && G.links.length) { // one signal travelling along the network
+        var u = t * 0.45 + G.p, l = G.links[Math.floor(u) % G.links.length], f = u % 1, A = P[l[0]], B = P[l[1]];
+        c.globalAlpha = Math.sin(f * 3.14) * 0.95 * dim; c.fillStyle = '#E9FFFC'; c.beginPath(); c.arc(A[0] + (B[0] - A[0]) * f, A[1] + (B[1] - A[1]) * f, 1.9, 0, 6.29); c.fill();
+      }
+    }
+    c.globalAlpha = 1;
+  }
+  function size() {
+    var w = document.documentElement.clientWidth, h = innerHeight; if (w === W && Math.abs(h - H) < 120) return; // ignore phone address bar changes
+    W = w; H = h; R = Math.min(devicePixelRatio || 1, 1.5); cv.width = W * R; cv.height = H * R; cv.style.width = W + 'px'; cv.style.height = H + 'px'; build(); draw(performance.now());
+  }
+  function loop(ms) { requestAnimationFrame(loop); if (ms - last < 30) return; last = ms; draw(ms); }
+  addEventListener('resize', size); size();
+  if (still) return;
+  addEventListener('pointermove', function (e) { if (e.pointerType === 'mouse') mx = e.clientX / innerWidth * 2 - 1; }, { passive: true });
+  requestAnimationFrame(loop);
 })();
 </script>
